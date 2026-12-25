@@ -1,0 +1,17 @@
+{
+ "name": "vlm_p4_llava15",
+ "group": "VLM_A",
+ "stage": "S-infer",
+ "verdict": "fail",
+ "reason": "accuracy not above chance",
+ "metric": "accuracy (synthetic Sort-of-CLEVR, 200 questions)",
+ "value": 0.315,
+ "chance": 0.35,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.074,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-25 16:06",
+ "notes": "LLaVA-1.5 7B (Liu et al. 2024); weights llava-hf/llava-1.5-7b-hf; shape 0.480, relation 0.150; parsable replies 200/200; seed 777"
+}
